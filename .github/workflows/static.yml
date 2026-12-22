@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Prepare HTML
+        run: cp "game_b_n_s_ng_cyber_strike_2088.html" "index.html"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
